@@ -1,0 +1,5 @@
+Variabel,Jumlah,Mean,Median,Minimum,Maksimum,Standar_Deviasi
+CustomerID,200,100.5,100.5,1,200,57.879184513951124
+Age,200,38.85,36,18,70,13.96900733155888
+Annual Income (k$),200,60.56,61.5,15,137,26.264721165271244
+Spending Score (1-100),200,50.2,50,1,99,25.823521668370173

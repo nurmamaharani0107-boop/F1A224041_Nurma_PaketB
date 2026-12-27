@@ -1,0 +1,6 @@
+Variabel,Tipe_Data
+CustomerID,numeric
+Gender,character
+Age,numeric
+Annual Income (k$),numeric
+Spending Score (1-100),numeric
